@@ -18,7 +18,6 @@ Languages — Python · C++ · SQL
 Tools — Streamlit · Flask · OpenCV · Git · Linux · PostgreSQL
 
 📫 Reach me
-Show Image
-Show Image
+israchaudry48@gmail.com
 
 Seeking a paid summer internship in AI or Cybersecurity — open to Pakistan-based and remote opportunities.
